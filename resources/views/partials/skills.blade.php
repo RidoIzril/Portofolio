@@ -1,17 +1,16 @@
 <section class="skills" id="skills">
 
-    <span class="skills-watermark">SKILL</span>
+    <span class="skills-watermark" aria-hidden="true">SKILL</span>
 
     <div class="skills-wrap">
 
         <div class="skills-header reveal">
-            <span class="skills-eyebrow">What I Bring</span>
-            <h1 class="skills-heading">My Skill Set</h1>
+            <h2 class="skills-heading bouncy-text">MY SKILL SET</h2>
         </div>
 
         <div class="skills-container">
 
-            <div class="skills-panel skills-hard reveal">
+            <div class="skills-panel skills-hard spotlight-card reveal">
                 <div class="panel-head">
                     <div class="panel-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -20,7 +19,7 @@
                         </svg>
                     </div>
                     <div>
-                        <h2>Hard Skill</h2>
+                        <h3>Hard Skill</h3>
                         <p>Kemampuan teknis</p>
                     </div>
                 </div>
@@ -83,7 +82,7 @@
                 <span class="divider-line"></span>
             </div>
 
-            <div class="skills-panel skills-soft reveal">
+            <div class="skills-panel skills-soft spotlight-card reveal">
                 <div class="panel-head">
                     <div class="panel-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -94,7 +93,7 @@
                         </svg>
                     </div>
                     <div>
-                        <h2>Soft Skill</h2>
+                        <h3>Soft Skill</h3>
                         <p>Kemampuan non-teknis</p>
                     </div>
                 </div>
@@ -131,23 +130,24 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!skillsSection) return;
 
     const revealEls = skillsSection.querySelectorAll('.reveal');
-    const bars = skillsSection.querySelectorAll('.skill-bar-fill');
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('is-visible');
 
-                if (entry.target.classList.contains('skills-panel')) {
+                if (entry.target.classList.contains('skills-panel') && !entry.target.dataset.animated) {
+                    entry.target.dataset.animated = '1';
                     entry.target.querySelectorAll('.skill-bar-fill').forEach((bar, i) => {
                         setTimeout(() => {
                             bar.style.width = bar.dataset.width + '%';
-                        }, i * 120);
+                            bar.classList.add('is-filled');
+                        }, i * 75);
                     });
                 }
             }
         });
-    }, { threshold: 0.2 });
+    }, { threshold: 0.18 });
 
     revealEls.forEach((el) => observer.observe(el));
 });

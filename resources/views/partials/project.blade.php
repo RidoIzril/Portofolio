@@ -1,190 +1,191 @@
-<section class="myproject" id="project">
- 
-    <span class="myproject-watermark">PROJECT</span>
- 
-    <h1 class="myproject-heading">MY PROJECT</h1>
- 
-    <div class="carousel">
- 
-        <button type="button" class="carousel-arrow arrow-left" id="prevBtn" aria-label="Project sebelumnya">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
- 
-        <div class="carousel-track">
- 
-            <div class="carousel-card side-card side-left" id="sideLeft">
-                <div class="card-frame">
-                    <img id="sideLeftImg" src="" alt="Project sebelumnya">
-                </div>
-                <p class="card-title" id="sideLeftTitle"></p>
-                <p class="card-subtitle" id="sideLeftSubtitle"></p>
-                <span class="card-btn">Selengkapnya</span>
-            </div>
- 
-            <div class="carousel-card center-card" id="centerCard">
-                <div class="card-frame">
-                    <img id="centerImg" src="" alt="Project aktif">
-                </div>
-            </div>
- 
-            <div class="carousel-card side-card side-right" id="sideRight">
-                <div class="card-frame">
-                    <img id="sideRightImg" src="" alt="Project berikutnya">
-                </div>
-                <p class="card-title" id="sideRightTitle"></p>
-                <p class="card-subtitle" id="sideRightSubtitle"></p>
-                <span class="card-btn">Selengkapnya</span>
-            </div>
- 
-        </div>
- 
-        <button type="button" class="carousel-arrow arrow-right" id="nextBtn" aria-label="Project berikutnya">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
- 
+@php
+$chateauProjects = [
+    [
+        'slug' => 'project-magang',
+        'world' => 'dark',
+        'theme' => 'dark',
+        'watermark' => 'MAGANG',
+        'title' => 'Project Magang',
+        'subtitle' => "Pelatihan & Profil\nDinkominfo Surabaya.",
+        'description' => "Website company profile dan manajemen pelatihan untuk BLC Surabaya.\nDilengkapi absensi pengunjung digital, booking jadwal pelatihan, dan dashboard laporan aktivitas harian.",
+        'image' => 'images/projectblc1.png',
+        'particle' => '#D4A574',
+    ],
+    [
+        'slug' => 'Project-Kantin-UPNVJT',
+        'world' => 'white',
+        'theme' => 'light',
+        'watermark' => 'KANTIN',
+        'title' => 'Website Kantin UPNVJT',
+        'subtitle' => "Digitalisasi Transaksi.\nE-Canteen Modern.",
+        'description' => "Sistem pemesanan dan pengelolaan kantin UPN \"Veteran\" Jawa Timur dengan 3 role pengguna.\nMenghadirkan payment gateway, live chat, manajemen menu, serta laporan dan diagram penjualan.",
+        'image' => 'images/kantincust.png',
+        'particle' => '#9A7D4A',
+    ],
+    [
+        'slug' => 'project-PKL',
+        'world' => 'silk',
+        'theme' => 'dark',
+        'watermark' => 'CODING',
+        'title' => 'Website Kampung Coding',
+        'subtitle' => "Representasi Digital.\nManajemen Pelatihan.",
+        'description' => "Website company profile untuk PT APIGS Indonesia Groups sebagai media informasi profesional.\nDilengkapi sistem pengelolaan kelas, pendaftaran peserta, dan manajemen testimoni pelatihan.",
+        'image' => 'images/12.png',
+        'particle' => '#93C5FD',
+    ],
+    [
+        'slug' => 'project-SIE',
+        'world' => 'pista',
+        'theme' => 'light',
+        'watermark' => 'DATA',
+        'title' => 'Dashboard Tenaga Kerja',
+        'subtitle' => "Visualisasi Data &\nAnalisis What-If.",
+        'description' => "Sistem Informasi Eksekutif yang menyajikan analisis data tenaga kerja secara interaktif.\nDilengkapi fitur drill-down per indikator, wilayah, dan tahun untuk mendukung pengambilan keputusan.",
+        'image' => 'images/SIE3.png',
+        'particle' => '#365314',
+    ],
+    [
+        'slug' => 'project-pakman',
+        'world' => 'crimson',
+        'theme' => 'dark',
+        'watermark' => 'PAKMAN',
+        'title' => 'Game Pakman',
+        'subtitle' => "Arcade Klasik.\nTantangan Real-Time.",
+        'description' => "Game arcade berbasis web bergaya Pac-Man dengan navigasi maze yang responsif.\nDilengkapi sistem skor, nyawa, collectible points, serta kecerdasan musuh AI yang dinamis.",
+        'image' => 'images/pakman.png',
+        'particle' => '#FCA5A5',
+    ],
+    [
+        'slug' => 'project-UIUX',
+        'world' => 'white',
+        'theme' => 'light',
+        'watermark' => 'UI / UX',
+        'title' => 'Pelaporan Kerusakan Jalan',
+        'subtitle' => "Desain Intuitif.\nLayanan Publik Cepat.",
+        'description' => "Perancangan antarmuka sistem pengaduan kerusakan jalan yang ramah pengguna.\nMemudahkan warga mengirim laporan dan membantu petugas memverifikasi serta memantau urgensi.",
+        'image' => 'images/uiux.png',
+        'particle' => '#9A7D4A',
+    ],
+    [
+        'slug' => 'project-SIP',
+        'world' => 'dark',
+        'theme' => 'dark',
+        'watermark' => 'ORDER',
+        'title' => 'Sistem Informasi Pemesanan',
+        'subtitle' => "Pemesanan Terintegrasi.\nKasir Hingga Dapur.",
+        'description' => "Platform pemesanan makanan online yang menghubungkan kasir, dapur, dan admin secara real-time.\nMempercepat alur pemenuhan pesanan sekaligus merapikan laporan transaksi harian.",
+        'image' => 'images/SIPUtama.png',
+        'particle' => '#E5C39C',
+    ],
+    [
+        'slug' => 'project-aspx',
+        'world' => 'silk',
+        'theme' => 'dark',
+        'watermark' => 'KASIR',
+        'title' => 'Kasir Surabaya Festival',
+        'subtitle' => "Transaksi Tiket.\nCepat & Terstruktur.",
+        'description' => "Aplikasi kasir tiket wahana berbasis ASP.NET Web Forms, VB.NET, dan MySQL.\nMengelola data pelanggan, tiket wahana, transaksi kasir, hingga rekap laporan penjualan.",
+        'image' => 'images/homeaspx.png',
+        'particle' => '#BFDBFE',
+    ],
+    [
+        'slug' => 'project-datmin',
+        'world' => 'pista',
+        'theme' => 'light',
+        'watermark' => 'MINING',
+        'title' => 'Data Mining',
+        'subtitle' => "Analisis Opini Publik.\nMachine Learning.",
+        'description' => "Eksplorasi dan klasifikasi opini publik menggunakan Python, web scraping, EDA, dan Word Cloud.\nMembandingkan 5 model Machine Learning untuk menemukan akurasi klasifikasi terbaik.",
+        'image' => 'images/model.png',
+        'particle' => '#365314',
+    ],
+];
+@endphp
+
+<section class="chateau-showcase" id="project" data-world="dark" data-theme="dark">
+
+    {{-- Sticky Global Background World + 25 Floating Particles --}}
+    <div class="chateau-backdrop" id="chateauBackdrop" aria-hidden="true">
+        <div class="chateau-gradient-layer is-active" id="chateauGradA"></div>
+        <div class="chateau-gradient-layer" id="chateauGradB"></div>
+        <div class="chateau-particles" id="chateauParticles"></div>
     </div>
- 
-    <div class="myproject-info">
-        <h3 id="activeTitle">Internship Project</h3>
-        <h4 id="activeSubtitle">Attendance and training website</h4>
-        <a href="#" class="btn-more" id="activeLink">Selengkapnya</a>
+
+    {{-- Sticky Right-Side Chapter Rail --}}
+    <nav class="chateau-rail" id="chateauRail" aria-label="Navigasi project">
+        @foreach ($chateauProjects as $idx => $p)
+            <button
+                type="button"
+                class="chateau-rail-dot {{ $idx === 0 ? 'is-active' : '' }}"
+                data-slide-index="{{ $idx }}"
+                aria-label="Ke project {{ $p['title'] }}"
+                title="{{ $p['title'] }}"
+            >
+                <span class="rail-num">{{ str_pad($idx + 1, 2, '0', STR_PAD_LEFT) }}</span>
+                <span class="rail-pip"></span>
+            </button>
+        @endforeach
+    </nav>
+
+    {{-- Full-Screen Scroll-Snap Project Worlds --}}
+    <div class="chateau-slides">
+        @foreach ($chateauProjects as $idx => $p)
+            <article
+                class="chateau-slide theme-{{ $p['theme'] }}"
+                id="project-slide-{{ $idx }}"
+                data-index="{{ $idx }}"
+                data-world="{{ $p['world'] }}"
+                data-theme="{{ $p['theme'] }}"
+                data-particle="{{ $p['particle'] }}"
+            >
+                {{-- Layer 1: Massive Serif Watermark --}}
+                <div class="chateau-watermark" aria-hidden="true">
+                    {{ $p['watermark'] }}
+                </div>
+
+                <div class="chateau-inner">
+                    {{-- Layer 2: Left Floating 3D Parallax Visual --}}
+                    <div class="chateau-visual-col">
+                        <div class="chateau-visual-entrance">
+                            <div class="chateau-float-wrap">
+                                <a
+                                    href="{{ route('project.detail', $p['slug']) }}"
+                                    class="chateau-tilt-stage"
+                                    aria-label="Lihat detail {{ $p['title'] }}"
+                                >
+                                    <img
+                                        src="{{ asset($p['image']) }}"
+                                        alt="{{ $p['title'] }}"
+                                        loading="{{ $idx === 0 ? 'eager' : 'lazy' }}"
+                                    >
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    {{-- Layer 3: Right Editorial Typography Block --}}
+                    <div class="chateau-copy-col">
+                        <div class="chateau-copy-entrance">
+                            <div class="chateau-index">
+                                {{ str_pad($idx + 1, 2, '0', STR_PAD_LEFT) }} / {{ str_pad(count($chateauProjects), 2, '0', STR_PAD_LEFT) }} &middot; {{ $p['title'] }}
+                            </div>
+
+                            <h2 class="chateau-subtitle">{!! nl2br(e($p['subtitle'])) !!}</h2>
+
+                            <p class="chateau-desc">{!! nl2br(e($p['description'])) !!}</p>
+
+                            <a href="{{ route('project.detail', $p['slug']) }}" class="chateau-detail-link magnetic">
+                                <span>Lihat Detail Project</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"/>
+                                    <polyline points="12 5 19 12 12 19"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        @endforeach
     </div>
- 
-    <div class="carousel-pagination">
-        <button type="button" id="pagPrev" aria-label="Sebelumnya">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="pagination-numbers" id="paginationNumbers"></div>
-        <button type="button" id="pagNext" aria-label="Berikutnya">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-    </div>
- 
+
 </section>
- 
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-
-    // Ganti isi array ini dengan 8 project kamu.
-    const projects = [
-        { image: "{{ asset('images/projectblc1.png') }}", title: "Project Magang", subtitle: "Website pelatihan dan Profile Perusahaan", slug: "project-magang" },
-        { image: "{{ asset('images/kantincust.png') }}", title: "Website Kantin UPNVJT", subtitle: "Website transaksi dan Pengelolaan", slug: "Project-Kantin-UPNVJT" },
-        { image: "{{ asset('images/12.png') }}", title: "Project PKL", subtitle: "Website Profil Perusahaan dan Manejemen Pelatihan", slug: "project-PKL" },
-        { image: "{{ asset('images/SIE3.png') }}", title: "Sistem Informasi Eksekutif", subtitle: "Visualisasi Data dan Analisis What If", slug: "project-SIE" },
-        { image: "{{ asset('images/pakman.png') }}", title: "Game Pakman", subtitle: "Website Game Points", slug: "project-pakman" },
-        { image: "{{ asset('images/uiux.png') }}", title: "UI / UX", subtitle: "Pelaporan Kerusakan Jalan", slug: "project-UIUX" },
-        { image: "{{ asset('images/SIPUtama.png') }}", title: "Sistem Informasi Pemesanan", subtitle: "Website Pemesanan Online", slug: "project-SIP" },
-        { image: "{{ asset('images/homeaspx.png') }}", title: "Website Kasir Surabaya Festival", subtitle: "Website Kasir Online", slug: "project-aspx" },
-        { image: "{{ asset('images/model.png') }}", title: "Data Mining", subtitle: "Analisis Kinerja Pemerintah", slug: "project-datmin" },
-    ];
-
-     let current = 0;
-    const total = projects.length;
- 
-    const centerImg = document.getElementById('centerImg');
-    const centerCard = document.getElementById('centerCard');
-    const sideLeftImg = document.getElementById('sideLeftImg');
-    const sideLeftTitle = document.getElementById('sideLeftTitle');
-    const sideLeftSubtitle = document.getElementById('sideLeftSubtitle');
-    const sideRightImg = document.getElementById('sideRightImg');
-    const sideRightTitle = document.getElementById('sideRightTitle');
-    const sideRightSubtitle = document.getElementById('sideRightSubtitle');
-    const activeTitle = document.getElementById('activeTitle');
-    const activeSubtitle = document.getElementById('activeSubtitle');
-    const activeLink = document.getElementById('activeLink');
-    const paginationNumbers = document.getElementById('paginationNumbers');
- 
-    function mod(n, m) {
-        return ((n % m) + m) % m;
-    }
- 
-    function render() {
-        const prevIndex = mod(current - 1, total);
-        const nextIndex = mod(current + 1, total);
- 
-        centerCard.classList.remove('pop');
-        void centerCard.offsetWidth; // restart animation
-        centerCard.classList.add('pop');
- 
-        centerImg.src = projects[current].image;
-        sideLeftImg.src = projects[prevIndex].image;
-        sideLeftTitle.textContent = projects[prevIndex].title;
-        sideLeftSubtitle.textContent = projects[prevIndex].subtitle;
-        sideRightImg.src = projects[nextIndex].image;
-        sideRightTitle.textContent = projects[nextIndex].title;
-        sideRightSubtitle.textContent = projects[nextIndex].subtitle;
- 
-        activeTitle.textContent = projects[current].title;
-        activeSubtitle.textContent = projects[current].subtitle;
-        activeLink.href = "/project/" + projects[current].slug;
- 
-        renderPagination();
-    }
- 
-    function renderPagination() {
-        paginationNumbers.innerHTML = '';
- 
-        let start = current - 1;
-        if (start < 0) start = 0;
-        if (start > total - 3) start = Math.max(total - 3, 0);
- 
-        const count = Math.min(3, total);
- 
-        for (let i = start; i < start + count; i++) {
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.textContent = i + 1;
-            btn.className = 'pag-number' + (i === current ? ' active' : '');
-            btn.addEventListener('click', () => {
-                current = i;
-                render();
-                restartAutoplay();
-            });
-            paginationNumbers.appendChild(btn);
-        }
-    }
- 
-    function goNext() {
-        current = mod(current + 1, total);
-        render();
-    }
- 
-    function goPrev() {
-        current = mod(current - 1, total);
-        render();
-    }
- 
-    document.getElementById('nextBtn').addEventListener('click', () => { goNext(); restartAutoplay(); });
-    document.getElementById('prevBtn').addEventListener('click', () => { goPrev(); restartAutoplay(); });
-    document.getElementById('pagNext').addEventListener('click', () => { goNext(); restartAutoplay(); });
-    document.getElementById('pagPrev').addEventListener('click', () => { goPrev(); restartAutoplay(); });
-    document.getElementById('sideRight').addEventListener('click', () => { goNext(); restartAutoplay(); });
-    document.getElementById('sideLeft').addEventListener('click', () => { goPrev(); restartAutoplay(); });
- 
-    /* ===== Autoplay ===== */
-    let autoplayTimer = null;
-    const AUTOPLAY_DELAY = 4000;
-    const myprojectSection = document.querySelector('.myproject');
- 
-    function startAutoplay() {
-        autoplayTimer = setInterval(goNext, AUTOPLAY_DELAY);
-    }
- 
-    function stopAutoplay() {
-        clearInterval(autoplayTimer);
-    }
- 
-    function restartAutoplay() {
-        stopAutoplay();
-        startAutoplay();
-    }
- 
-    if (myprojectSection) {
-        myprojectSection.addEventListener('mouseenter', stopAutoplay);
-        myprojectSection.addEventListener('mouseleave', startAutoplay);
-    }
- 
-    render();
-    startAutoplay();
-});
-</script>

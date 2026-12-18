@@ -1,28 +1,33 @@
-<div class="mobile-alert" id="mobileAlert">
-    <span>&#128187; Tampilan lebih optimal jika dibuka menggunakan perangkat desktop/laptop.</span>
-    <button type="button" onclick="document.getElementById('mobileAlert').remove()" aria-label="Tutup notifikasi">&times;</button>
-</div>
-
 <section class="cover" id="home">
-    <div class="cover-bg">
+    <div class="cover-bg" data-parallax="0.18">
         <img src="{{ asset('images/2.png') }}" alt="Cover background">
         <div class="cover-overlay"></div>
     </div>
 
-    <h1 class="cover-title">PORTOFOLIO</h1>
+    <div class="cover-ambient-glow" aria-hidden="true"></div>
 
-    <div class="cover-model">
+    <h1 class="cover-title" data-parallax="-0.12">
+        <span class="cover-title-inner">PORTOFOLIO</span>
+    </h1>
+
+    <div class="cover-model" data-parallax="0.06">
         <img src="{{ asset('images/Profile.png') }}" alt="Foto profil Rido Izril Qonata">
     </div>
 
     <div class="cover-bottom">
-        <div class="cover-bottom-left">
+        <div class="cover-bottom-left cover-stagger">
             <p>
                 Fullstack developer dengan fokus pada pengalaman pengguna,
                 membangun aplikasi web modern dari sisi frontend hingga backend.
             </p>
             <div class="cover-links">
-                <span>ridoizril@gmail.com</span>
+                <a href="mailto:ridoizril@gmail.com" class="cover-linkedin">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cover-linkedin-icon">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="m2 7 10 6 10-6"/>
+                    </svg>
+                    <span>ridoizril@gmail.com</span>
+                </a>
                 <a href="https://www.linkedin.com/in/rido-izril-qonata-b25387310/" target="_blank" rel="noopener noreferrer" class="cover-linkedin" aria-label="LinkedIn">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="cover-linkedin-icon">
                         <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.114 20.452H3.559V9h3.555v11.452z"/>
@@ -38,7 +43,11 @@
             </div>
         </div>
 
-        <div class="cover-bottom-right">
+        <a href="#about" class="cover-scroll-cue" aria-label="Scroll ke bagian About">
+            <span class="scroll-cue-line"></span>
+        </a>
+
+        <div class="cover-bottom-right cover-stagger">
             <span>Surabaya, East Java, ID</span>
         </div>
     </div>
